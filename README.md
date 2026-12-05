@@ -17,7 +17,7 @@ A terminal user interface (TUI) tool for managing GitHub repositories at scale. 
 
 ### Prerequisites
 
-- Go 1.21+
+- Go 1.26.0 or later
 - [GitHub CLI](https://cli.github.com/) (`gh`) installed and authenticated
 
 ### Build from source
@@ -27,6 +27,9 @@ git clone https://github.com/llbbl/repjan.git
 cd repjan
 go build -o repjan ./cmd/repjan
 ```
+
+To install with Go, run `go install ./cmd/repjan` from the checkout.
+Go rejects version-suffixed installs such as `@latest` because `go.mod` excludes a libc version to match SQLite's dependency.
 
 ## Usage
 
